@@ -42,7 +42,7 @@ hobbies:
 </div>
 
 ### 🌱 Learning
-`Flutter` `Dart` `React` `Laravel` `AWS`
+`Flutter`  `React` `Laravel` `AWS`
 
 ---
 
