@@ -20,7 +20,7 @@ Location: Nepal
 studying: BCA (Bachelor in Computer Application)
 focus:
   - Web Development (PHP, Laravel, JavaScript, React)
-  - Mobile Development (Java, Android, Flutter, Dart)
+  
   - Cloud (AWS)
 currently_learning:
   - Flutter & Dart
